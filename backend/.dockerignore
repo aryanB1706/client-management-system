@@ -1,0 +1,11 @@
+.git
+.github
+vendor
+node_modules
+.env
+.env.backup
+.phpunit.result.cache
+storage/*.key
+npm-debug.log
+yarn-error.log
+auth.json
